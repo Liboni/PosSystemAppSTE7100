@@ -1,0 +1,68 @@
+com/handheld/uhfrdemo/ServerUrlDialog.java
+ com.handheld.uhfrdemo.ServerUrlDialog
+ com.handheld.uhfrdemo.ServerUrlDialog$1
+ com.handheld.uhfrdemo.ServerUrlDialog$OnServerUrlSetListener
+com/handheld/uhfrdemo/Fragment4_Kill.java
+ com.handheld.uhfrdemo.Fragment4_Kill
+ com.handheld.uhfrdemo.Fragment4_Kill$1
+ com.handheld.uhfrdemo.Fragment4_Kill$2
+com/handheld/uhfrdemo/ScanUtil.java
+ com.handheld.uhfrdemo.ScanUtil
+ com.handheld.uhfrdemo.ScanUtil$1
+ com.handheld.uhfrdemo.ScanUtil$ScanUtilHolder
+com/handheld/uhfrdemo/Fragment3_Lock.java
+ com.handheld.uhfrdemo.Fragment3_Lock
+ com.handheld.uhfrdemo.Fragment3_Lock$1
+ com.handheld.uhfrdemo.Fragment3_Lock$2
+ com.handheld.uhfrdemo.Fragment3_Lock$3
+ com.handheld.uhfrdemo.Fragment3_Lock$4
+com/handheld/uhfrdemo/SoundPoolMgr.java
+ com.handheld.uhfrdemo.SoundPoolMgr
+ com.handheld.uhfrdemo.SoundPoolMgr$1
+ com.handheld.uhfrdemo.SoundPoolMgr$SoundPoolMgrHolder
+com/handheld/uhfrdemo/MyApplication.java
+ com.handheld.uhfrdemo.MyApplication
+com/handheld/uhfr/BuildConfig.java
+ com.handheld.uhfr.BuildConfig
+com/handheld/uhfrdemo/Fragment5_Settings.java
+ com.handheld.uhfrdemo.Fragment5_Settings
+ com.handheld.uhfrdemo.Fragment5_Settings$1
+ com.handheld.uhfrdemo.Fragment5_Settings$2
+ com.handheld.uhfrdemo.Fragment5_Settings$3
+ com.handheld.uhfrdemo.Fragment5_Settings$4
+com/handheld/uhfrdemo/Util.java
+ com.handheld.uhfrdemo.Util
+com/handheld/uhfrdemo/NetworkHelper.java
+ com.handheld.uhfrdemo.NetworkHelper
+ com.handheld.uhfrdemo.NetworkHelper$1
+ com.handheld.uhfrdemo.NetworkHelper$2
+ com.handheld.uhfrdemo.NetworkHelper$3
+ com.handheld.uhfrdemo.NetworkHelper$NetworkCallback
+com/handheld/uhfrdemo/EPCadapter.java
+ com.handheld.uhfrdemo.EPCadapter
+ com.handheld.uhfrdemo.EPCadapter$1
+ com.handheld.uhfrdemo.EPCadapter$ViewHolder
+com/handheld/uhfrdemo/EpcDataModel.java
+ com.handheld.uhfrdemo.EpcDataModel
+com/handheld/uhfrdemo/MainActivity.java
+ com.handheld.uhfrdemo.MainActivity
+com/handheld/uhfrdemo/Fragment2_ReadAndWrite.java
+ com.handheld.uhfrdemo.Fragment2_ReadAndWrite
+ com.handheld.uhfrdemo.Fragment2_ReadAndWrite$1
+ com.handheld.uhfrdemo.Fragment2_ReadAndWrite$2
+ com.handheld.uhfrdemo.Fragment2_ReadAndWrite$3
+ com.handheld.uhfrdemo.Fragment2_ReadAndWrite$4
+ com.handheld.uhfrdemo.Fragment2_ReadAndWrite$5
+com/handheld/uhfrdemo/Fragment1_Inventory.java
+ com.handheld.uhfrdemo.Fragment1_Inventory
+ com.handheld.uhfrdemo.Fragment1_Inventory$1
+ com.handheld.uhfrdemo.Fragment1_Inventory$2
+ com.handheld.uhfrdemo.Fragment1_Inventory$3
+ com.handheld.uhfrdemo.Fragment1_Inventory$4
+ com.handheld.uhfrdemo.Fragment1_Inventory$5
+com/handheld/uhfrdemo/ProductDataModel.java
+ com.handheld.uhfrdemo.ProductDataModel
+com/handheld/uhfrdemo/ProductAdapter.java
+ com.handheld.uhfrdemo.ProductAdapter
+ com.handheld.uhfrdemo.ProductAdapter$1
+ com.handheld.uhfrdemo.ProductAdapter$ViewHolder

@@ -1,0 +1,88 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.handheld.uhfr"
+4    android:versionCode="16"
+5    android:versionName="2.13" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="19"
+8-->C:\Users\libon\source\repos\POINT-OF-SALES-SYSTEM-APP-ST-E7100\app\src\main\AndroidManifest.xml
+9        android:targetSdkVersion="28" />
+9-->C:\Users\libon\source\repos\POINT-OF-SALES-SYSTEM-APP-ST-E7100\app\src\main\AndroidManifest.xml
+10
+11    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+11-->C:\Users\libon\source\repos\POINT-OF-SALES-SYSTEM-APP-ST-E7100\app\src\main\AndroidManifest.xml:6:5-76
+11-->C:\Users\libon\source\repos\POINT-OF-SALES-SYSTEM-APP-ST-E7100\app\src\main\AndroidManifest.xml:6:22-73
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->C:\Users\libon\source\repos\POINT-OF-SALES-SYSTEM-APP-ST-E7100\app\src\main\AndroidManifest.xml:7:5-67
+12-->C:\Users\libon\source\repos\POINT-OF-SALES-SYSTEM-APP-ST-E7100\app\src\main\AndroidManifest.xml:7:22-64
+13    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+13-->C:\Users\libon\source\repos\POINT-OF-SALES-SYSTEM-APP-ST-E7100\app\src\main\AndroidManifest.xml:8:5-80
+13-->C:\Users\libon\source\repos\POINT-OF-SALES-SYSTEM-APP-ST-E7100\app\src\main\AndroidManifest.xml:8:22-77
+14    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+14-->C:\Users\libon\source\repos\POINT-OF-SALES-SYSTEM-APP-ST-E7100\app\src\main\AndroidManifest.xml:9:5-81
+14-->C:\Users\libon\source\repos\POINT-OF-SALES-SYSTEM-APP-ST-E7100\app\src\main\AndroidManifest.xml:9:22-78
+15    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+15-->C:\Users\libon\source\repos\POINT-OF-SALES-SYSTEM-APP-ST-E7100\app\src\main\AndroidManifest.xml:10:5-79
+15-->C:\Users\libon\source\repos\POINT-OF-SALES-SYSTEM-APP-ST-E7100\app\src\main\AndroidManifest.xml:10:22-76
+16    <!-- 在sdcard中创建/删除文件的权限 -->
+17    <uses-permission android:name="android.permission.MOUNT_UNMOUNT_FILESYSTEMS" />
+17-->C:\Users\libon\source\repos\POINT-OF-SALES-SYSTEM-APP-ST-E7100\app\src\main\AndroidManifest.xml:12:5-13:47
+17-->C:\Users\libon\source\repos\POINT-OF-SALES-SYSTEM-APP-ST-E7100\app\src\main\AndroidManifest.xml:12:22-81
+18
+19    <application
+19-->C:\Users\libon\source\repos\POINT-OF-SALES-SYSTEM-APP-ST-E7100\app\src\main\AndroidManifest.xml:15:5-33:19
+20        android:name="com.handheld.uhfrdemo.MyApplication"
+20-->C:\Users\libon\source\repos\POINT-OF-SALES-SYSTEM-APP-ST-E7100\app\src\main\AndroidManifest.xml:18:9-59
+21        android:allowBackup="true"
+21-->C:\Users\libon\source\repos\POINT-OF-SALES-SYSTEM-APP-ST-E7100\app\src\main\AndroidManifest.xml:17:9-35
+22        android:appComponentFactory="android.support.v4.app.CoreComponentFactory"
+22-->[com.android.support:support-compat:28.0.0] C:\Users\libon\.gradle\caches\transforms-2\files-2.1\2a6c121eda6c2cbe33230f54b72bbbd4\support-compat-28.0.0\AndroidManifest.xml:22:18-91
+23        android:debuggable="true"
+24        android:icon="@drawable/uhf_r"
+24-->C:\Users\libon\source\repos\POINT-OF-SALES-SYSTEM-APP-ST-E7100\app\src\main\AndroidManifest.xml:19:9-39
+25        android:label="@string/app_name"
+25-->C:\Users\libon\source\repos\POINT-OF-SALES-SYSTEM-APP-ST-E7100\app\src\main\AndroidManifest.xml:20:9-41
+26        android:screenOrientation="portrait"
+26-->C:\Users\libon\source\repos\POINT-OF-SALES-SYSTEM-APP-ST-E7100\app\src\main\AndroidManifest.xml:21:9-45
+27        android:supportsRtl="true"
+27-->[com.github.yewei02538:HiPermission:f612024] C:\Users\libon\.gradle\caches\transforms-2\files-2.1\f41f1a5616a56b0cdaa18479f9a9d43d\HiPermission-f612024\AndroidManifest.xml:13:9-35
+28        android:testOnly="true"
+29        android:theme="@style/AppTheme"
+29-->C:\Users\libon\source\repos\POINT-OF-SALES-SYSTEM-APP-ST-E7100\app\src\main\AndroidManifest.xml:22:9-40
+30        android:usesCleartextTraffic="true" >
+30-->C:\Users\libon\source\repos\POINT-OF-SALES-SYSTEM-APP-ST-E7100\app\src\main\AndroidManifest.xml:16:9-44
+31        <activity
+31-->C:\Users\libon\source\repos\POINT-OF-SALES-SYSTEM-APP-ST-E7100\app\src\main\AndroidManifest.xml:23:9-32:20
+32            android:name="com.handheld.uhfrdemo.MainActivity"
+32-->C:\Users\libon\source\repos\POINT-OF-SALES-SYSTEM-APP-ST-E7100\app\src\main\AndroidManifest.xml:24:13-62
+33            android:configChanges="keyboardHidden|orientation|screenSize"
+33-->C:\Users\libon\source\repos\POINT-OF-SALES-SYSTEM-APP-ST-E7100\app\src\main\AndroidManifest.xml:25:13-74
+34            android:label="@string/app_name"
+34-->C:\Users\libon\source\repos\POINT-OF-SALES-SYSTEM-APP-ST-E7100\app\src\main\AndroidManifest.xml:27:13-45
+35            android:launchMode="standard" >
+35-->C:\Users\libon\source\repos\POINT-OF-SALES-SYSTEM-APP-ST-E7100\app\src\main\AndroidManifest.xml:26:13-42
+36            <intent-filter>
+36-->C:\Users\libon\source\repos\POINT-OF-SALES-SYSTEM-APP-ST-E7100\app\src\main\AndroidManifest.xml:28:13-31:29
+37                <action android:name="android.intent.action.MAIN" />
+37-->C:\Users\libon\source\repos\POINT-OF-SALES-SYSTEM-APP-ST-E7100\app\src\main\AndroidManifest.xml:29:17-69
+37-->C:\Users\libon\source\repos\POINT-OF-SALES-SYSTEM-APP-ST-E7100\app\src\main\AndroidManifest.xml:29:25-66
+38
+39                <category android:name="android.intent.category.LAUNCHER" />
+39-->C:\Users\libon\source\repos\POINT-OF-SALES-SYSTEM-APP-ST-E7100\app\src\main\AndroidManifest.xml:30:17-77
+39-->C:\Users\libon\source\repos\POINT-OF-SALES-SYSTEM-APP-ST-E7100\app\src\main\AndroidManifest.xml:30:27-74
+40            </intent-filter>
+41        </activity>
+42        <activity
+42-->[com.github.yewei02538:HiPermission:f612024] C:\Users\libon\.gradle\caches\transforms-2\files-2.1\f41f1a5616a56b0cdaa18479f9a9d43d\HiPermission-f612024\AndroidManifest.xml:14:9-18:57
+43            android:name="me.weyye.hipermission.PermissionActivity"
+43-->[com.github.yewei02538:HiPermission:f612024] C:\Users\libon\.gradle\caches\transforms-2\files-2.1\f41f1a5616a56b0cdaa18479f9a9d43d\HiPermission-f612024\AndroidManifest.xml:15:13-68
+44            android:configChanges="orientation|keyboardHidden"
+44-->[com.github.yewei02538:HiPermission:f612024] C:\Users\libon\.gradle\caches\transforms-2\files-2.1\f41f1a5616a56b0cdaa18479f9a9d43d\HiPermission-f612024\AndroidManifest.xml:16:13-63
+45            android:screenOrientation="portrait"
+45-->[com.github.yewei02538:HiPermission:f612024] C:\Users\libon\.gradle\caches\transforms-2\files-2.1\f41f1a5616a56b0cdaa18479f9a9d43d\HiPermission-f612024\AndroidManifest.xml:17:13-49
+46            android:theme="@style/CustomTheme_Dialog" />
+46-->[com.github.yewei02538:HiPermission:f612024] C:\Users\libon\.gradle\caches\transforms-2\files-2.1\f41f1a5616a56b0cdaa18479f9a9d43d\HiPermission-f612024\AndroidManifest.xml:18:13-54
+47    </application>
+48
+49</manifest>

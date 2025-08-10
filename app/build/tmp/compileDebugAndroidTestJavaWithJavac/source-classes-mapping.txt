@@ -1,0 +1,2 @@
+com/handheld/uhfr/test/BuildConfig.java
+ com.handheld.uhfr.test.BuildConfig
