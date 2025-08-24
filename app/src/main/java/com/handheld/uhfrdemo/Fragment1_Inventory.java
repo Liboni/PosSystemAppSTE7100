@@ -179,16 +179,40 @@ public class Fragment1_Inventory extends Fragment implements OnCheckedChangeList
                             String pdesc = jsonObject.getString("pdesc");
                             ProductDataModel product;
                             if (productMap.containsKey(pcode)) {
+                                boolean found = false;
                                 product = productMap.get(pcode);
-                                if (product != null) {
-                                    product.addTag(new EpcDataModel(epc));
+                                for (int i = 0; i < listEpc.size(); i++) {
+                                    if (listEpc.get(i).getCode().equals(pcode)) {
+                                        found = true;
+                                        if (product != null) {
+                                            boolean tagExists = false;
+
+                                            // check if tag already exists
+                                            for (EpcDataModel tag : product.getTags()) {
+                                                if (tag.getepc().equals(epc)) { // assuming getEpc() returns EPC string
+                                                    tagExists = true;
+                                                    break;
+                                                }
+                                            }
+                                            if (!tagExists) {
+                                                product.addTag(new EpcDataModel(epc));
+                                                product.setCount(product.getCount() + 1);
+                                                listEpc.set(i, product);
+                                                break;
+                                            }
+                                        }
+                                    }
                                 }
-                                product.setCount(product.getCount()+1);
-                                listEpc.add(product);
+                                if (!found) {
+                                    product = new ProductDataModel(pdesc, pcode,1);
+                                    product.addTag(new EpcDataModel(epc));
+                                    productMap.put(product.getCode(),product);
+                                    listEpc.add(product);
+                                }
                             } else {
                                 product = new ProductDataModel(pdesc, pcode,1);
                                 product.addTag(new EpcDataModel(epc));
-                                productMap.put(epc,product);
+                                productMap.put(product.getCode(),product);
                                 listEpc.add(product);
                             }
                             adapter = new ProductAdapter(getActivity(), listEpc);

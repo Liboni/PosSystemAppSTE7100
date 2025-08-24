@@ -12,7 +12,7 @@
         android:layout_alignParentTop="true"
         android:background="@color/gre"
         android:gravity="center"
-        android:text="@string/inventory_epc"
+        android:text="Inventory Count"
         android:textColor="@color/wr"
         android:textSize="26dp" />
 
@@ -48,7 +48,7 @@
             android:layout_height="match_parent"
             android:layout_weight="1"
             android:gravity="center"
-            android:text="@string/inventory_epc"
+            android:text="Inventory Count"
             android:textColor="@color/blu"
             android:textSize="20dp" />
 
@@ -58,7 +58,7 @@
             android:layout_height="match_parent"
             android:layout_weight="1"
             android:gravity="center"
-            android:text="@string/read_write_tag"
+            android:text="Inventory Adjustment"
             android:textColor="@color/gre"
             android:textSize="20dp" />
 
