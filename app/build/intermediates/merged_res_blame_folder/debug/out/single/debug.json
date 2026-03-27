@@ -16,16 +16,16 @@
         "source": "C:\\Users\\libon\\source\\repos\\POINT-OF-SALES-SYSTEM-APP-ST-E7100\\app\\src\\main\\res\\drawable-mdpi\\ic_launcher.png"
     },
     {
-        "merged": "C:\\Users\\libon\\source\\repos\\POINT-OF-SALES-SYSTEM-APP-ST-E7100\\app\\build\\intermediates\\res\\merged\\debug\\drawable-anydpi-v21_ic_warning.xml.flat",
-        "source": "C:\\Users\\libon\\source\\repos\\POINT-OF-SALES-SYSTEM-APP-ST-E7100\\app\\build\\generated\\res\\pngs\\debug\\drawable-anydpi-v21\\ic_warning.xml"
+        "merged": "C:\\Users\\libon\\source\\repos\\POINT-OF-SALES-SYSTEM-APP-ST-E7100\\app\\build\\intermediates\\res\\merged\\debug\\layout_fragment_kill.xml.flat",
+        "source": "C:\\Users\\libon\\source\\repos\\POINT-OF-SALES-SYSTEM-APP-ST-E7100\\app\\src\\main\\res\\layout\\fragment_kill.xml"
     },
     {
         "merged": "C:\\Users\\libon\\source\\repos\\POINT-OF-SALES-SYSTEM-APP-ST-E7100\\app\\build\\intermediates\\res\\merged\\debug\\drawable-ldpi_ic_warning.png.flat",
         "source": "C:\\Users\\libon\\source\\repos\\POINT-OF-SALES-SYSTEM-APP-ST-E7100\\app\\build\\generated\\res\\pngs\\debug\\drawable-ldpi\\ic_warning.png"
     },
     {
-        "merged": "C:\\Users\\libon\\source\\repos\\POINT-OF-SALES-SYSTEM-APP-ST-E7100\\app\\build\\intermediates\\res\\merged\\debug\\layout_fragment_kill.xml.flat",
-        "source": "C:\\Users\\libon\\source\\repos\\POINT-OF-SALES-SYSTEM-APP-ST-E7100\\app\\src\\main\\res\\layout\\fragment_kill.xml"
+        "merged": "C:\\Users\\libon\\source\\repos\\POINT-OF-SALES-SYSTEM-APP-ST-E7100\\app\\build\\intermediates\\res\\merged\\debug\\drawable-anydpi-v21_ic_warning.xml.flat",
+        "source": "C:\\Users\\libon\\source\\repos\\POINT-OF-SALES-SYSTEM-APP-ST-E7100\\app\\build\\generated\\res\\pngs\\debug\\drawable-anydpi-v21\\ic_warning.xml"
     },
     {
         "merged": "C:\\Users\\libon\\source\\repos\\POINT-OF-SALES-SYSTEM-APP-ST-E7100\\app\\build\\intermediates\\res\\merged\\debug\\drawable-anydpi-v24_ic_loading.xml.flat",
@@ -96,12 +96,12 @@
         "source": "C:\\Users\\libon\\source\\repos\\POINT-OF-SALES-SYSTEM-APP-ST-E7100\\app\\src\\main\\res\\layout\\fragment_lock.xml"
     },
     {
-        "merged": "C:\\Users\\libon\\source\\repos\\POINT-OF-SALES-SYSTEM-APP-ST-E7100\\app\\build\\intermediates\\res\\merged\\debug\\raw_beep51.wav.flat",
-        "source": "C:\\Users\\libon\\source\\repos\\POINT-OF-SALES-SYSTEM-APP-ST-E7100\\app\\src\\main\\res\\raw\\beep51.wav"
-    },
-    {
         "merged": "C:\\Users\\libon\\source\\repos\\POINT-OF-SALES-SYSTEM-APP-ST-E7100\\app\\build\\intermediates\\res\\merged\\debug\\drawable-ldpi_ic_success.png.flat",
         "source": "C:\\Users\\libon\\source\\repos\\POINT-OF-SALES-SYSTEM-APP-ST-E7100\\app\\build\\generated\\res\\pngs\\debug\\drawable-ldpi\\ic_success.png"
+    },
+    {
+        "merged": "C:\\Users\\libon\\source\\repos\\POINT-OF-SALES-SYSTEM-APP-ST-E7100\\app\\build\\intermediates\\res\\merged\\debug\\raw_beep51.wav.flat",
+        "source": "C:\\Users\\libon\\source\\repos\\POINT-OF-SALES-SYSTEM-APP-ST-E7100\\app\\src\\main\\res\\raw\\beep51.wav"
     },
     {
         "merged": "C:\\Users\\libon\\source\\repos\\POINT-OF-SALES-SYSTEM-APP-ST-E7100\\app\\build\\intermediates\\res\\merged\\debug\\drawable-xhdpi_ic_warning.png.flat",

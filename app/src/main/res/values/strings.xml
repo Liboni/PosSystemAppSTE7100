@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Digital Sphere Technologies</string>
+    <string name="app_name">Digital Sphere Technologies (C6)</string>
     <string name="hello_world">Hello world!</string>
     <string name="action_settings">Settings</string>
     <string name="action_uhf">About Uhf</string>

@@ -1,4 +1,4 @@
-#Sat Aug 23 10:47:15 CAT 2025
+#Sat Mar 21 13:12:32 CAT 2026
 base.0=C\:\\Users\\libon\\source\\repos\\POINT-OF-SALES-SYSTEM-APP-ST-E7100\\app\\build\\intermediates\\dex\\debug\\mergeDexDebug\\classes.dex
 path.1=classes2.dex
 renamed.1=classes2.dex
